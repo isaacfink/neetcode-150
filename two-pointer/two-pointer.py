@@ -66,6 +66,7 @@ class Solution:
 
     """
     https://neetcode.io/problems/max-water-container/question?list=neetcode150
+    O(n) time | O(1) space
     """
 
     def maxArea(self, heights: list[int]) -> int:
